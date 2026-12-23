@@ -1,0 +1,4 @@
+# Copy to .dev.vars for local tests only. NEVER commit .dev.vars.
+GITHUB_TOKEN=github_pat_replace_me
+BRIDGE_TOKEN=replace_with_a_long_random_string
+ALEXA_SKILL_ID=amzn1.ask.skill.replace-me
