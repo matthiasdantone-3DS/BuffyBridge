@@ -1,0 +1,49 @@
+{
+  "manifest": {
+    "manifestVersion": "1.0",
+    "publishingInformation": {
+      "locales": {
+        "it-IT": {
+          "name": "Buffy",
+          "summary": "Parla con Buffy usando la voce, tramite il ponte GitHub BuffyBridge.",
+          "description": "Skill personale per parlare con Buffy. Dici una domanda, la skill la scrive nel ponte GitHub BuffyBridge, aspetta la risposta e la legge ad alta voce. Se la risposta non e pronta, puoi chiedere di ripeterla piu tardi.",
+          "examplePhrases": [
+            "Alexa, apri Buffy",
+            "Alexa, chiedi a Buffy che ore sono",
+            "Alexa, apri Buffy e ripeti"
+          ],
+          "keywords": [
+            "buffy",
+            "assistente",
+            "promemoria",
+            "domande"
+          ],
+          "smallIconUri": "",
+          "largeIconUri": ""
+        }
+      },
+      "isAvailableWorldwide": false,
+      "testingInstructions": "Skill in modalita di sviluppo. Apri la skill con: Alexa, apri Buffy. Poi di: chiedi a Buffy una domanda. Per rileggere l'ultima risposta: ripeti. Per uscire: chiudi.",
+      "category": "PRODUCTIVITY",
+      "distributionCountries": [
+        "IT"
+      ]
+    },
+    "apis": {
+      "custom": {
+        "endpoint": {
+          "uri": "https://REPLACE-WITH-YOUR-WORKER.workers.dev/alexa"
+        },
+        "interfaces": []
+      }
+    },
+    "permissions": [],
+    "privacyAndCompliance": {
+      "allowsPurchases": false,
+      "usesPersonalInfo": false,
+      "isChildDirected": false,
+      "isExportCompliant": true,
+      "containsAds": false
+    }
+  }
+}
