@@ -1,0 +1,75 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "buffy",
+      "intents": [
+        {
+          "name": "ApriIntent",
+          "slots": [],
+          "samples": [
+            "iniziamo",
+            "inizia",
+            "sono qui",
+            "cosa sai fare"
+          ]
+        },
+        {
+          "name": "ChiediIntent",
+          "slots": [
+            {
+              "name": "frase",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "chiedi {frase}",
+            "chiedi a buffy {frase}",
+            "domanda {frase}",
+            "scrivi {frase}",
+            "di' a buffy {frase}"
+          ]
+        },
+        {
+          "name": "RipetiIntent",
+          "slots": [],
+          "samples": [
+            "ripeti",
+            "ripeti la risposta",
+            "ripetimi la risposta",
+            "leggi di nuovo",
+            "cosa ha detto"
+          ]
+        },
+        {
+          "name": "ChiudiIntent",
+          "slots": [],
+          "samples": [
+            "chiudi",
+            "esci",
+            "basta cosi"
+          ]
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "slots": [],
+          "samples": [
+            "aiuto"
+          ]
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "slots": []
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "slots": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "slots": []
+        }
+      ],
+      "types": []
+    }
+  }
+}
