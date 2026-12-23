@@ -1,0 +1,15 @@
+{
+  "name": "buffybridge-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BuffyBridge Cloudflare Worker: Alexa and Apple Watch bridge to Buffy through GitHub.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
