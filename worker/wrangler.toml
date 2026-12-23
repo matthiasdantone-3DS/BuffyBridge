@@ -1,0 +1,20 @@
+name = "buffybridge"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Secrets (set with `npx wrangler secret put <NAME>`, never put them here):
+#   GITHUB_TOKEN      fine-grained token, only repo BuffyBridge, Contents: Read and write
+#   BRIDGE_TOKEN      shared secret for Apple Watch / Shortcuts and /repeat
+#   ALEXA_SKILL_ID    optional but recommended: skill ID amzn1.ask.skill....
+
+[vars]
+GITHUB_OWNER = "MatthiasDantone-3DS"
+GITHUB_REPO = "BuffyBridge"
+GITHUB_BRANCH = "main"
+INBOX_PATH = "bridge/inbox.json"
+OUTBOX_PATH = "bridge/outbox.json"
+ALEXA_WAIT_MS = "6500"
+WATCH_WAIT_MS = "15000"
+POLL_MS = "700"
+MAX_CHARS = "500"
